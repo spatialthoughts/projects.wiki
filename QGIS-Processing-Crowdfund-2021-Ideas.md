@@ -24,7 +24,8 @@
 | Embed Resources in Models | Allow storing style files, also allow dataset (i.e. timezones)
 | Port QConsolidate to Core |
 | Have a PyQGIS script algorithm in Modeler |
-| Make modeler blocks light up in different colors as the model is running | Pending, running, successful etc. Need to move the modeler output dialog to a panel
+| Make modeler blocks light up in different colors as the model is running | Pending, running, successful etc. Need to move the modeler output dialog to a panel |
+| Add a search filter box to the panel where you select from multiple layers, so that it's easier to pick layers from large projects. Also make sure the "select all" button only applies to filtered results, so you can use the filter and select all to quickly select a bunch of relevant layers instead of clicking them one-by-one
 
 
 
