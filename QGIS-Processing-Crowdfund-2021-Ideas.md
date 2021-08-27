@@ -21,7 +21,7 @@
 | Custom wrappers support for parameters | Currently it is possible to create custom widget wrappers for existing parameters in C++ but they can't be used to the full extent. For instance, modeler relies on the wrapper registry only and does not take into account wrapper override. | Make Model Input/Algorithm Output default for Layers instead of QGIS Project Layers | 
 | Add Validate Model button | Check if using local layers, check for portability
 | Embed Resources in Models | Allow storing style files, also allow dataset (i.e. timezones)
-
+| Port QConsolidate to Core |
 
 
 
