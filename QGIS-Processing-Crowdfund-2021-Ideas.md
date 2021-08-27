@@ -24,7 +24,7 @@
 | Embed Resources in Models | Allow storing style files, also allow dataset (i.e. timezones)
 | Port QConsolidate to Core |
 | Have a PyQGIS script algorithm in Modeler |
-| Make modeler blocks light up in different colors as the model is running | Pending, running, successful etc.
+| Make modeler blocks light up in different colors as the model is running | Pending, running, successful etc. Need to move the modeler output dialog to a panel
 
 
 
