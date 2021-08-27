@@ -22,7 +22,7 @@
 | Add Validate Model button | Check if using local layers, check for portability
 | Embed Resources in Models | Allow storing style files, also allow dataset (i.e. timezones)
 | Port QConsolidate to Core |
-
+| Have a PyQGIS script algorithm in Modeler |
 
 
 
