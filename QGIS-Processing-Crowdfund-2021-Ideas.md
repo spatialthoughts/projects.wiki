@@ -20,7 +20,7 @@
 | Redo the history panel and make it more user-friendly and flexible |  Currently it's rather tricky to see what input values were used, and what the outputs are (unless you're familiar with python!). It'd be nice to present these in a more user-friendly way, and especially give better access to the input / output files (e.g. a way to easily re-add these to the map). I think a great help would be to also show the equivalent qgis_process command in the history panel! |
 | Custom wrappers support for parameters | Currently it is possible to create custom widget wrappers for existing parameters in C++ but they can't be used to the full extent. For instance, modeler relies on the wrapper registry only and does not take into account wrapper override. | Make Model Input/Algorithm Output default for Layers instead of QGIS Project Layers | 
 | Add Validate Model button | Check if using local layers, check for portability
-
+| Embed Resources in Models | Allow storing style files
 
 
 
