@@ -27,6 +27,6 @@
 | Have a PyQGIS script algorithm in Modeler |
 | Make modeler blocks light up in different colors as the model is running | Pending, running, successful etc. Need to move the modeler output dialog to a panel |
 | Add a search filter box to the panel where you select from multiple layers| ...so that it's easier to pick layers from large projects. Also make sure the "select all" button only applies to filtered results, so you can use the filter and select all to quickly select a bunch of relevant layers instead of clicking them one-by-one
-
+| Add a support for fetching algorithms online | So that you can dynamically fetch more models from e.g. https://plugins.qgis.org/models/ or from plugins that ship with algs.
 
 
